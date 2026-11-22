@@ -169,7 +169,7 @@ gopd@^1.0.1:
   resolved "https://registry.yarnpkg.com/gopd/-/gopd-1.2.0.tgz#89f56b8217bdbc8802bd299df6d7f1081d7e51a1"
   integrity sha512-ZUKRh6/kUFoAiTAtTYPZJ3hw9wNxx+BIBOijnlG9PnrJsCcSjs1wyyD6vJpaYtgnzDrKYRSqf3OO6Rfa93xsRg==
 
-handlebars@^4.7.9:
+handlebars@^4.7.10:
   version "4.7.10"
   resolved "https://registry.yarnpkg.com/handlebars/-/handlebars-4.7.10.tgz#12419ea1b41391b3ffcf003f2164dcbce090c417"
   integrity sha512-P5VJMVM7qgBn6vjXMw8WG9uVI+ncf2pi72j4de4yz5ZULLj2RGqLYaKOYGsgyrViQ0tePOVlN1tDCCXXtFqXKg==
@@ -302,15 +302,15 @@ serialize-error@^7.0.1:
   dependencies:
     type-fest "^0.13.1"
 
-snyk-to-html@3.7.11:
-  version "3.7.11"
-  resolved "https://registry.yarnpkg.com/snyk-to-html/-/snyk-to-html-3.7.11.tgz#97e25e801a16400a354eec412f39fa6c77a7ce3b"
-  integrity sha512-pMpaCGsom9K3DXo5lj7dEs1aCh6ssBVUDd8CbPP1TrGZV5enaQgbe6oSSz0XUKtpuSA9FaGUv+XVfJ3Ss699Sw==
+snyk-to-html@3.7.12:
+  version "3.7.12"
+  resolved "https://registry.yarnpkg.com/snyk-to-html/-/snyk-to-html-3.7.12.tgz#182662f1bd91c71739bc645462b25beb4dc16e50"
+  integrity sha512-sqkDifLrNh3+wdYDh/qY/y0Sh4sHuPOghLWuxugh6HT/jxrPjxt54bQy5GnCKCziB83BJgjJ7tuqMqslmRO9cQ==
   dependencies:
     chalk "4.1.2"
     commander "^14.0.0"
     debug "^4.4.1"
-    handlebars "^4.7.9"
+    handlebars "^4.7.10"
     lodash.isempty "^4.4.0"
     lodash.orderby "^4.6.0"
     marked "^4.0.12"
